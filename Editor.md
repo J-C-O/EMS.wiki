@@ -4,6 +4,9 @@ Potentielle Frameworks für den Editor:
 - [2] https://archive.codeplex.com/?p=quickgraph (100% C#)
 - [3] https://www.codeproject.com/articles/29518/a-graph-tree-drawing-control-for-wpf?fid=1526819&df=90&mpp=25&sort=Position&view=Normal&spc=Relaxed&select=2737790&fr=41&prof=True
 
+Anleitung zum selber implementieren:
+- https://rachel53461.wordpress.com/2014/04/20/algorithm-for-drawing-trees/
+
 Layout-Algorithmen:
 - Spring-Electric Force Directed Placement algorithm as explained in Efficient and High Quality Force-Directed Graph Drawing by Yifan Hu.
 - **Buchheim Tree Drawing**
