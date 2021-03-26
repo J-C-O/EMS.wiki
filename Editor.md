@@ -11,6 +11,7 @@ Layout-Algorithmen:
 - Stress Majorization
 - Spectral Layout Algorithm
 - **Reingold-Tilford algorithm** (implementiert durch [3])
+
 Anforderungen an den Editor:
 - Darstellung von Baumstrukturen 
 - Eingabe der nötigen Daten
