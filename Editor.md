@@ -1,7 +1,8 @@
 Potentielle Frameworks für den Editor:
-- https://archive.codeplex.com/?p=graphsharp (abhängig von QuickGraph + Support von async/await)
-- https://github.com/microsoft/automatic-graph-layout (letzter commit vor 7 Tagen)
-- https://archive.codeplex.com/?p=quickgraph (100% C#)
+- [0] https://archive.codeplex.com/?p=graphsharp (abhängig von QuickGraph + Support von async/await)
+- [1] https://github.com/microsoft/automatic-graph-layout (letzter commit vor 7 Tagen)
+- [2] https://archive.codeplex.com/?p=quickgraph (100% C#)
+- [3] https://www.codeproject.com/articles/29518/a-graph-tree-drawing-control-for-wpf?fid=1526819&df=90&mpp=25&sort=Position&view=Normal&spc=Relaxed&select=2737790&fr=41&prof=True
 
 Layout-Algorithmen:
 - Spring-Electric Force Directed Placement algorithm as explained in Efficient and High Quality Force-Directed Graph Drawing by Yifan Hu.
@@ -9,7 +10,7 @@ Layout-Algorithmen:
 - Spring/Repulsion Model
 - Stress Majorization
 - Spectral Layout Algorithm
-
+- **Reingold-Tilford algorithm** (implementiert durch [3])
 Anforderungen an den Editor:
 - Darstellung von Baumstrukturen 
 - Eingabe der nötigen Daten
